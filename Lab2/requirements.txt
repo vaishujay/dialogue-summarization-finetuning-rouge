@@ -1,0 +1,27 @@
+# Core Python ML stack
+numpy==1.26.4
+pandas==2.0.3
+
+# PyTorch (CPU – Coursera compatible)
+torch==1.13.1
+torchdata==0.5.1
+
+# Hugging Face ecosystem (mutually compatible)
+transformers==4.27.2
+datasets==2.11.0
+huggingface-hub==0.14.1
+tokenizers==0.13.3
+
+# Dataset backend
+pyarrow==12.0.1
+
+# Evaluation & metrics
+evaluate==0.4.0
+rouge-score==0.1.2
+
+# Fine-tuning utilities
+loralib==0.1.1
+peft==0.3.0
+
+# Progress bars
+tqdm>=4.65.0

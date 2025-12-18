@@ -1,0 +1,11 @@
+pip install uv
+uv init 
+uv venv
+source .venv/bin/activate
+
+Coursera_classes) (base) vaishnavirohitkulange@Vaishnavis-MacBook-Air Coursera_classes % python -m ipykernel install --user \
+  --name coursera-venv \
+  --display-name "Python (coursera-venv)"
+
+Installed kernelspec coursera-venv in /Users/vaishnavirohitkulange/Library/Jupyter/kernels/coursera-venv
+(Coursera_classes) (base) vaishnavirohitkulange@Vaishnavis-MacBook-Air Coursera_classes %   select this kernal
